@@ -11,7 +11,7 @@ I'm **Samruddhi**, a student at DY Patil International University, Pune.
 ## 📫 How to reach me
 
 - GitHub: [samruddhi193](https://github.com/samruddhi193)
-- (Add more contact info or social links here!)
+  
 
 ## ⚡ Fun facts
 
